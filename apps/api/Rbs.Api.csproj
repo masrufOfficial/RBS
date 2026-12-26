@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" /><Content Include="../../config/knowledge.json" Link="knowledge.json" CopyToOutputDirectory="PreserveNewest" /><Content Include="../../fixtures/synthetic/past-due.json" Link="past-due.json" CopyToOutputDirectory="PreserveNewest" /><PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" /><Content Include="../../db/migrations/001_demo.sql" Link="001_demo.sql" CopyToOutputDirectory="PreserveNewest" /><Content Include="../../config/catalog.json" Link="catalog.json" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+</Project>

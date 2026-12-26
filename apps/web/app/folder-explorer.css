@@ -1,0 +1,138 @@
+.folder-workbench {
+  display: grid;
+  grid-template-columns: minmax(220px, 2fr) minmax(280px, 3fr);
+  gap: 12px;
+  margin: 12px 0;
+  align-items: start;
+}
+.folder-column {
+  min-width: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 16px;
+}
+.folder-column header,
+.folder-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.folder-column header {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--edge);
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+}
+.folder-column h2,
+.folder-column h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.folder-column span,
+.folder-path {
+  color: var(--muted);
+}
+.folder-column button,
+.folder-column select,
+.folder-column textarea {
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font: inherit;
+}
+.folder-column button {
+  cursor: pointer;
+}
+.folder-column button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.folder-column .folder-run {
+  background: var(--accent);
+  color: var(--surface);
+}
+.folder-column label {
+  display: grid;
+  gap: 4px;
+  margin: 8px 0;
+}
+.folder-column textarea {
+  width: 100%;
+  min-height: 96px;
+  resize: vertical;
+}
+.folder-files {
+  margin: 10px 0;
+  display: grid;
+}
+.folder-files button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+.folder-files button:hover {
+  background: var(--track);
+}
+.folder-column pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 340px;
+  overflow: auto;
+  padding: 10px;
+  background: var(--track);
+}
+@media (max-width: 1050px) {
+  .folder-workbench {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.copilot-modes {
+  display: flex;
+  gap: 3px;
+  margin: 0 12px 8px;
+  padding: 3px;
+  border-radius: 6px;
+  background: var(--track);
+}
+.copilot-modes button {
+  flex: 1;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  padding: 6px;
+  cursor: pointer;
+}
+.copilot-modes button[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+}
+.copilot-files .folder-column {
+  margin-bottom: 8px;
+  padding: 10px;
+}
+.copilot-files select {
+  width: 100%;
+  max-width: 100%;
+}
+.copilot-files label {
+  min-width: 0;
+  max-width: 100%;
+}
+.copilot-files .folder-files {
+  max-height: 160px;
+  overflow: auto;
+}
+.copilot-files pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

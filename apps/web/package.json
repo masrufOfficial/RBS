@@ -1,0 +1,27 @@
+{
+  "name": "rbs-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "check": "tsc --noEmit",
+    "lint": "eslint app"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.468.0",
+    "@fontsource/inter": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.8",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.31",
+    "@eslint/eslintrc": "^3"
+  }
+}

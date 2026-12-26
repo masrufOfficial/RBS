@@ -1,0 +1,2 @@
+# Preserve exact bytes: mapping labels and hashes depend on them.
+* -text

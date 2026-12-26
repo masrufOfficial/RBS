@@ -1,0 +1,16 @@
+{
+ "version":"SYNTHETIC-PD-1",
+ "key":"DEMO-LOAN-001",
+ "borrower":"Synthetic borrower A",
+ "borrowerId":"DEMO-CIB-01",
+ "branch":"DEMO-BR-01",
+ "outstanding":125000.00,
+ "exposureLimit":150000.00,
+ "interestSuspense":1000.00,
+ "eligibleSecurity":20000.00,
+ "requiredProvision":5000.00,
+ "maintainedProvision":5000.00,
+ "controlTotal":125000.00,
+ "riskWeight":50.00,
+ "daysPastDue":45
+}
